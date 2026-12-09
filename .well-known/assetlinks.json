@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.natimario39_blip.twa",
+    "sha256_cert_fingerprints": ["C2:D7:F7:0C:2C:6D:71:64:CF:76:4B:7D:09:E2:92:5C:22:69:48:8D:1F:6C:F1:37:AF:A5:57:90:D1:EF:74:56"]
+  }
+}]
